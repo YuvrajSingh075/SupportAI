@@ -7,7 +7,7 @@ const EmbedClient = ({ ownerId }: { ownerId: string }) => {
     const router = useRouter()
     const embedCode = `
     <script 
-        src="${process.env.NEXT_PUBLIC_APP_URL}/chatBot.js" 
+        src="${process.env.NEXTAUTH_URL}/chatBot.js" 
         data-owner-id="${ownerId}">
     </script>`
     const [copied, setCopied] = useState(false);
