@@ -30,7 +30,3 @@ const userSchema = new mongoose.Schema<Iuser>({
 const User = mongoose.models?.User || mongoose.model("User", userSchema)
 
 export default User
-
-//singhyuvraj0374_db_user
-//ZUWszznWwMMRIlbU
-//mongodb+srv://singhyuvraj0374_db_user:ZUWszznWwMMRIlbU@cluster0.t204rdk.mongodb.net/
